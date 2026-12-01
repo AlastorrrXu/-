@@ -1,0 +1,19 @@
+    <section class="hero shell" aria-labelledby="collection-title">
+      <div class="hero-text">
+        <p class="eyebrow"><span class="ink-rule" aria-hidden="true"></span>随笔集</p>
+        <h1 id="collection-title">$series</h1>
+        <blockquote><p>$excerpt</p></blockquote>
+        <a class="read-link" href="$first_url">读第一篇</a>
+      </div>
+      <figure class="cover">
+        <img src="assets/yuji.webp" width="1200" height="800"
+             fetchpriority="high" alt="题图插画。雨水落在窗玻璃上，一摞微微卷边的试卷搁在窗旁的小课桌上。">
+      </figure>
+    </section>
+    <section id="mulu" class="archive shell" aria-labelledby="archive-title" tabindex="-1">
+      <div class="archive-heading">
+        <h2 id="archive-title">篇目</h2>
+        <span class="entry-count">共 $count 篇</span>
+      </div>
+$entries
+    </section>
